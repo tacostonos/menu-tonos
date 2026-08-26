@@ -1,70 +1,24 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Menú - Los Toños Taquería</title>
-
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      margin: 0;
-      background-color: #fff;
-      color: #333;
-    }
-
-    header {
-      padding: 30px 20px;
-    }
-
-    header img {
-      max-width: 220px;
-      max-height: 120px;
-    }
-
-    h1 {
-      margin: 15px 0;
-      font-size: 2em;
-    }
-
-    p {
-      font-size: 16px;
-      padding: 0 20px;
-    }
-
-    .boton {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 15px 28px;
-      background-color: #111;
-      color: white;
-      text-decoration: none;
-      border-radius: 8px;
-      font-size: 18px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#231f20">
+<title>Menú | Los Toños Taquería</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#231f20}
+body{width:100%;overflow-x:hidden}
+.menu{width:100%;max-width:900px;margin:0 auto;background:#f7f2cf}
+.menu img{display:block;width:100%;height:auto;margin:0;padding:0}
+</style>
 </head>
-
 <body>
-
-  <header>
-    <img src="logo.png" alt="Los Toños Taquería">
-    <h1>MENÚ</h1>
-
-    <p>Abriendo nuestro menú...</p>
-
-    <a class="boton" href="MENU QUERETARO.pdf">
-      Ver menú
-    </a>
-  </header>
-
-  <script>
-    setTimeout(function() {
-      window.location.href = "MENU QUERETARO.pdf";
-    }, 800);
-  </script>
-
+<main class="menu">
+<img src="menu-1.webp" alt="Los Toños Taquería" fetchpriority="high">
+<img src="menu-2.webp" alt="Menú Los Toños - Página 1" loading="eager">
+<img src="menu-3.webp" alt="Menú Los Toños - Página 2" loading="lazy">
+<img src="menu-4.webp" alt="Los Toños - Desde 1982" loading="lazy">
+</main>
 </body>
 </html>
